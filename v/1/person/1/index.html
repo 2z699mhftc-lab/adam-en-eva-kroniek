@@ -1,0 +1,159 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adam · The Chronicle</title><style>
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;src:url(../../../../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;src:url(../../../../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya';font-weight:400;src:url(../../../../fonts/alegreya-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya';font-weight:400;font-style:italic;src:url(../../../../fonts/alegreya-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Alegreya';font-weight:600;src:url(../../../../fonts/alegreya-latin-600-normal.woff2) format('woff2')}
+:root{--loam:#241a14;--bark:#4a3524;--straw:#d9b56a;--bone:#efe6d2;--ink:#120c08;--lapis:#2c5596;--px:'Atkinson Hyperlegible',system-ui,sans-serif;--serif:'Alegreya',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--loam);color:var(--ink);font:17px/1.5 var(--serif)}
+a{color:var(--lapis);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{display:grid;grid-template-columns:200px 1fr;max-width:1180px;margin:0 auto;min-height:100vh}
+nav{padding:18px 14px;color:var(--bone);font-family:var(--px);font-size:15px}
+nav .logo{font-size:22px;color:var(--straw);line-height:1.1;margin-bottom:18px;display:block}
+nav .logo small{display:block;font-size:12px;color:var(--bone);opacity:.75;margin-top:4px}
+nav a{display:block;color:var(--bone);padding:3px 0}nav a:hover{color:var(--straw);text-decoration:none}
+.ord-old [data-msgs=new],.ord-new [data-msgs=old]{display:flex;flex-direction:column-reverse}
+nav button.ord{display:block;background:none;border:1px solid var(--bark);color:var(--bone);font:400 13px var(--px);padding:3px 8px;cursor:pointer}nav button.ord:hover{color:var(--straw)}
+nav h4{font-weight:400;color:var(--straw);margin:16px 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+nav form input{width:100%;font:15px var(--serif);padding:4px 6px;border:2px solid var(--bark);background:var(--bone)}
+main{background:var(--bone);padding:22px 32px 48px;box-shadow:0 0 0 4px var(--bark),6px 6px 0 4px rgba(0,0,0,.35);margin:12px 12px 12px 0}
+h1,h2,h3{font-family:var(--px);font-weight:600;color:var(--loam);line-height:1.2}
+h1{font-size:30px;margin:0 0 2px;border-bottom:3px solid var(--bark);padding-bottom:6px}
+h2{font-size:21px;margin:26px 0 8px;border-bottom:2px solid #cdbf9f;padding-bottom:3px}
+h3{font-size:17px;margin:16px 0 6px}
+.sub{font-style:italic;color:#5b4a3a;margin:2px 0 14px}
+.box{float:right;width:300px;margin:0 0 14px 20px;border:3px solid var(--bark);background:#f6efde;font-size:15px}
+.box h3{margin:0;background:var(--bark);color:var(--straw);padding:5px 8px;font-size:16px;text-align:center}
+.box table{width:100%;border-collapse:collapse}.box th,.box td{text-align:left;vertical-align:top;padding:4px 8px;border-top:1px solid #ddd0b0}
+.box th{width:40%;font-weight:600}
+.lead{font-size:18px}
+.story{border-left:4px solid var(--straw);background:#f6efde;padding:8px 14px;margin:10px 0}
+.story .by{font-size:13px;color:#6b5a48;font-style:italic;margin-top:6px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+ul.ev{padding-left:0;list-style:none;margin:6px 0}ul.ev li{padding:2px 0 2px 64px;text-indent:-64px}
+.ev.noyr li{padding-left:0;text-indent:0}
+.yr{display:inline-block;width:60px;text-indent:0;font-family:var(--px);font-size:13px;color:#6b5a48}
+.tag{font-family:var(--px);font-size:12px;background:var(--bark);color:var(--bone);padding:0 5px;margin-right:4px}
+table.t{border-collapse:collapse;width:100%;font-size:15px}table.t th,table.t td{padding:4px 8px;border-bottom:1px solid #d7c9a8;text-align:left}
+table.t th{font-family:var(--px);font-weight:400;background:#e3d6b6}
+table.t.fit{width:auto}
+.dead{color:#6b5a48}
+.tree ul{list-style:none;padding-left:22px;border-left:2px dotted #b8a57e;margin:2px 0}.tree>ul{border:0;padding-left:0}
+.note{font-size:14px;color:#6b5a48}
+blockquote{margin:6px 0;padding:4px 12px;border-left:3px solid #cdbf9f;font-style:italic}
+.kn{clear:both;margin-top:26px;border:2px dashed #b8a57e;background:#f6efde;padding:6px 14px}
+.kn h3{margin:6px 0}.kn.edit{border-style:dotted}.kn summary{cursor:pointer;font-family:var(--px);font-size:14px;padding:4px 0}
+.kn textarea{width:100%;font:16px var(--serif);padding:6px;border:2px solid var(--bark);background:var(--bone)}
+.kn button{font:15px var(--px);background:var(--bark);color:var(--bone);border:0;padding:4px 14px;cursor:pointer}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 22px;clear:both}
+figure.chart{margin:6px 0}figure.chart figcaption{font-family:var(--px);font-size:14px}
+figure.map{margin:8px 0 14px;clear:both}figure.map svg{width:100%;height:auto;border:3px solid var(--bark);display:block}
+figure.map text{font:12px var(--px);fill:#120c08;paint-order:stroke;stroke:#efe6d2;stroke-width:3px}
+figure.map figcaption{font-size:14px;color:#5b4a3a;margin-top:4px}.lg{margin-right:14px;white-space:nowrap}figure.map figcaption .lg svg{width:16px;height:16px;border:0;display:inline-block;vertical-align:-3px}
+.box figure.map{margin:0}.box figure.map svg{border:0;border-top:1px solid #ddd0b0}.box figure.map figcaption{padding:2px 8px 6px;font-size:12px}
+footer{clear:both;margin-top:36px;font-size:13px;color:#6b5a48;border-top:1px solid #cdbf9f;padding-top:8px}
+.cards,.ord-old .cards[data-msgs],.ord-new .cards[data-msgs]{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:8px 0 14px}
+.ord-old .cards[data-msgs=new]>*,.ord-new .cards[data-msgs=old]>*{order:calc(-1 * var(--i,0))}
+.card{background:#f6efde;box-shadow:0 0 0 3px var(--bark),4px 4px 0 3px var(--ink);display:flex;gap:12px;padding:10px;align-items:flex-start;font-size:15px;line-height:1.35}
+.card img,.card .noimg{flex:none;width:72px;height:72px;image-rendering:pixelated;background:#3a2a1c;box-shadow:0 0 0 2px var(--ink)}
+.card b{display:block;font-family:var(--px);font-size:16px;color:var(--loam)}.card .w{color:#5b4a3a;font-size:14px}.card .u{color:#6b5a48;font-size:13px}
+.tlf{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}.tlf button{min-height:40px;padding:6px 12px;font:15px var(--px);border:0;cursor:pointer;background:#e3d6b6;color:var(--loam);box-shadow:3px 3px 0 var(--ink)}
+.tlf a{min-height:40px;padding:8px 12px;font:15px var(--px);background:#e3d6b6;color:var(--loam);box-shadow:3px 3px 0 var(--ink)}
+.tlf a.on,.tlf button[aria-pressed=true]{background:var(--bark);color:var(--straw)}
+.tly{display:flex;gap:18px;padding:10px 0;border-bottom:2px solid #ddd0b0}.tly>div:first-child{flex:none;width:96px}.tly h3{margin:0}.tly .n{font-size:13px;color:#6b5a48}
+.tlall{display:block;margin-top:4px;font-size:13px}
+ul.evall li.key{font-weight:700}
+.tly ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:4px}.tly li .tag{margin-right:6px}
+.k-life .tag{background:#a83a24}.k-find .tag{background:#2c5596}.k-fun .tag{background:#4d7340}.k-world .tag{background:#6b5a48}
+.moment{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:22px;align-items:start}
+.moment figure{margin:0}.moment svg{width:100%;height:auto;display:block;border:3px solid var(--bark);box-shadow:5px 5px 0 var(--ink);image-rendering:pixelated}
+.moment figcaption{font-size:13px;color:#6b5a48;margin-top:6px}.moment .says{font-style:italic}
+.earlier{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}.earlier p{margin:4px 0 0;font-size:14px;line-height:1.35}.earlier svg{width:100%;height:auto;display:block;border:2px solid var(--bark)}
+@media (max-width:760px){.moment{grid-template-columns:1fr}.wrap{grid-template-columns:1fr}nav{padding:10px 12px}nav .logo{margin-bottom:8px}nav h4{display:none}nav a{display:inline-block;margin:0 12px 2px 0}nav form{margin-bottom:6px}main{margin:0}.box{float:none;width:auto;margin:0 0 14px}.cols{grid-template-columns:1fr}}
+main{min-width:0}
+.mt{position:absolute;opacity:0}.ml{display:none}
+@media (max-width:760px){nav .ml{display:inline-block;font:400 17px var(--px);color:var(--loam);background:var(--straw);padding:6px 16px;margin:4px 0;cursor:pointer}.mt:focus-visible+.ml{outline:3px solid var(--bone)}.mt:not(:checked)~.mi{display:none}nav .mi h4{display:block;margin:12px 0 2px}nav .mi a{padding:5px 0}}
+
+.sec{margin:0}.scr{overflow-x:auto;margin:6px 0 10px}.scr table.t{width:auto;min-width:min(100%,460px)}.scr.full table.t{min-width:100%}.scr table.t td{vertical-align:top}.scr table.t td.nb{vertical-align:middle}
+.toc{font-size:15px;color:#5b4a3a}.bkyears{font-size:15px}.bkyears a,.bkyears b{margin-right:8px}
+table.t .nb{width:110px}table.t.num td.nr{text-align:right;white-space:nowrap}
+.nb i{display:block;height:9px;background:#4d7340}span.nb{display:inline-block;width:60px;height:9px;background:#ddd0b0;vertical-align:middle}
+.str{display:inline-block;width:46px;height:7px;background:#ddd0b0;margin-right:6px;vertical-align:middle}.str i{display:block;height:100%;background:#9a6a14}
+.dl{margin-left:4px;color:#6b5a48}.dl.up{color:#3f6b2f}.dl.dn{color:#a83a24}
+.bl{list-style:none;margin:4px 0;padding:0}.bl li{margin:0 0 5px}.bl small,table.t small{color:#6b5a48}
+tr.gone,li.gone,.strains .gone{color:#80705c}.strains .gone li:not(.gone){color:var(--ink)}.laws tr.gone td:first-child,.ltree .gone{text-decoration:line-through}
+.sw{display:inline-block;width:10px;height:10px;margin-right:5px;box-shadow:0 0 0 1px var(--ink)}
+.zoo{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:4px 20px;align-items:start}.zoo .scr{margin:0}
+.strains,.strains ul,.ltree,.ltree ul{list-style:none;padding-left:18px;margin:2px 0}.strains,.ltree{padding-left:0}.strains ul,.ltree ul{border-left:2px solid #cdbf9f}
+.figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}.figc{display:flex;gap:10px;align-items:flex-start}svg.fig{flex:none;background:#0b1024;border:2px solid var(--bark)}
+.sec>svg,.charts svg,svg.web{max-width:100%;height:auto}
+.ch{margin:0}.ch figcaption{font-family:var(--px);font-size:14px}.ch figcaption b{margin-left:6px}.ch .ax{stroke:#cdbf9f}.ch .tk{font:11px var(--px);fill:#5b4a3a}
+.play{font:700 14px/1 var(--px);min-width:76px;padding:7px 9px;margin:2px 4px 2px 0;background:#e3d6b6;color:var(--loam);border:1px solid var(--bark);cursor:pointer}.play.on{background:var(--bark);color:var(--straw)}.songvol label{display:inline-flex;gap:8px;align-items:center;margin-right:12px}.songvol input{accent-color:#87600c}.play[hidden],.songvol[hidden]{display:none}
+.wctl{display:flex;flex-wrap:wrap;gap:6px 18px;margin:8px 0;font-size:15px}.wctl span{display:flex;flex-wrap:wrap;gap:4px;align-items:center}.wctl a{padding:2px 8px;background:#e3d6b6;color:var(--loam)}.wctl a.on{background:var(--bark);color:var(--straw)}
+.web{background:#f6efde;border:3px solid var(--bark);display:block}.web .wnm{font:13px var(--px);fill:var(--ink)}.web .tie:hover line:first-child{opacity:1}
+.treewrap{overflow:auto}.treewrap svg{display:block;margin:0 auto}.treewrap .ln{stroke:#8a6a3e;stroke-width:2;fill:none}.treewrap .ln.love{stroke:#c85a4a}
+.treewrap{border:3px solid var(--bark);background:#f6efde;margin:8px 0 14px;padding:6px}.treewrap .nd rect:first-child{fill:#e3d6b6;stroke:var(--bark);stroke-width:2}.treewrap a:hover rect:first-child{fill:#f4e3b4}.treewrap .nd.dead rect:first-child{fill:#efe6d2;stroke-dasharray:4 3}
+.treewrap .nm{font:700 13px var(--px);fill:#2c5596}.treewrap .fam{font:400 11px var(--px);fill:#5b4a3a}.treewrap .ag{font:13px var(--serif);fill:var(--ink)}.treewrap .mn{font:italic 12px var(--serif);fill:#5b4a3a}
+
+@font-face{font-family:'Pixelify Sans';font-weight:400;src:url(../../../../fonts/pixelify-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Pixelify Sans';font-weight:700;src:url(../../../../fonts/pixelify-sans-latin-700-normal.woff2) format('woff2')}
+:root{--pix:'Pixelify Sans',monospace}
+body{font:17px/1.55 'Atkinson Hyperlegible',system-ui,sans-serif}
+h1,h2,h3,nav .logo,nav h4,.tag,.yr,table.t th,.bktabs a,figure.chart figcaption,.box h3,.btn,.tlf button,nav button.ord{font-family:var(--pix)!important;font-weight:400}
+h1{font-size:38px;font-weight:700;border-bottom-width:4px}h2{font-size:25px}h3{font-size:19px}
+nav .logo{font-size:28px}nav h4{font-size:14px;letter-spacing:.08em}
+main{box-shadow:0 0 0 4px var(--bark),8px 8px 0 4px var(--ink)}
+.box{box-shadow:5px 5px 0 0 var(--ink)}
+.story{font-family:var(--serif);font-style:italic;font-size:18px}
+.hero{margin:-22px -32px 22px;position:relative;background:#2c5596;border-bottom:4px solid var(--bark);overflow:hidden}
+.hero svg{display:block;width:100%;height:220px;shape-rendering:crispEdges}
+.hero .t{position:absolute;left:28px;bottom:20px;color:var(--bone);text-shadow:3px 3px 0 var(--ink)}
+.hero .t small{display:block;font:14px var(--pix);letter-spacing:.12em;color:#f4c542}
+.hero h1{border:0;color:var(--bone);font-size:46px;margin:2px 0 0;padding:0}
+.btn{display:inline-block;background:var(--bark);color:var(--straw)!important;padding:10px 16px;box-shadow:4px 4px 0 var(--ink);font-size:19px;margin:4px 0 8px;min-height:44px}
+.btn:hover{text-decoration:none;background:#5c4330}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:22px 0 6px}
+.tiles a{background:var(--bark);color:var(--bone);padding:10px 14px;box-shadow:4px 4px 0 var(--ink);font-size:14px}
+.tiles a b{display:block;font:400 20px var(--pix);color:var(--straw)}.tiles a:hover{text-decoration:none;background:#5c4330}
+@media (max-width:760px){.hero{margin:-10px -12px 16px}.hero h1{font-size:34px}}
+</style></head><body><div class="wrap">
+<nav><a class="logo" href="../../../../v/1/">The Chronicle<small>of The First World</small></a>
+<form action="../../../../v/1/search/"><input name="q" placeholder="Search the Chronicle" aria-label="Search"></form>
+<input type="checkbox" id="mt" class="mt"><label for="mt" class="ml">Menu</label><div class="mi"><h4>Read</h4><a href="../../../../v/1/">Main page</a><a href="../../../../v/1/moment/">A moment in the world</a>
+<h4>People</h4><a href="../../../../v/1/people/">People</a><a href="../../../../v/1/families/">Families</a><a href="../../../../v/1/births/">Births</a><a href="../../../../v/1/deaths/">Deaths</a><a href="../../../../v/1/web/">Web of people</a><a href="../../../../v/1/between/">Between people</a>
+<h4>Life</h4><a href="../../../../v/1/lore/">Peoples and beliefs</a><a href="../../../../v/1/languages/">Languages</a><a href="../../../../v/1/dictionary/">Dictionary</a><a href="../../../../v/1/music/">Music</a><a href="../../../../v/1/freetime/">Free time</a><a href="../../../../v/1/drink/">Drink and herbs</a><a href="../../../../v/1/property/">Property and trade</a>
+<h4>World</h4><a href="../../../../v/1/map/">Map</a><a href="../../../../v/1/nature/">Nature</a><a href="../../../../v/1/land/">Land and wood</a><a href="../../../../v/1/matter/">Matter and laws</a><a href="../../../../v/1/disasters/">Disasters</a><a href="../../../../v/1/sky/">Sky</a>
+<h4>History</h4><a href="../../../../v/1/timeline/">Timeline</a><a href="../../../../v/1/years/">Years</a><a href="../../../../v/1/discoveries/">Discoveries</a><a href="../../../../v/1/numbers/">Numbers</a>
+<h4>Order</h4><button type="button" class="ord" data-ord>Newest first ↓</button>
+<h4>About</h4><a href="../../../../v/1/#idea">The idea behind it</a></div></nav>
+<main><h1>Adam</h1><p class="sub">Living · man · 1st generation</p>
+<div class="box"><h3>Adam</h3><table>
+
+<tr><th>Born</th><td>20 years before the world began</td></tr>
+
+
+
+<tr><th>Parents</th><td>none (a founder)</td></tr>
+<tr><th>Partner</th><td><a href="../../../../v/1/person/2/">Eve</a></td></tr>
+<tr><th>Children</th><td>—</td></tr>
+<tr><th>People</th><td>Massupra <i>("the first people")</i></td></tr>
+<tr><th>Known for</th><td>mostly digging for roots, the best at it among them</td></tr>
+<tr><th>Knows how to</th><td>—</td></tr></table><figure class="map"><svg viewBox="0 0 300 210" role="img" aria-label="Map">
+<image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABpCAIAAABXp015AAAHr0lEQVR4nO2dzZEcNwyFOzM5AWfgGHRxAr7YB/msCJyKglA4OrRq3EWCwAPwAHJUW8XD1Gw3CbwPAMn+mb1+//O3uvbPf3+8PgxNOQU/2GtMdSs1bHX6hQCokO/5ZQO/96VoEpER0rUzIdFFeS+EuHkQQvHof//+6/Xhbm1S/koIdd1io0BZODCbEbqgdsZ1P8XXKBTzTLONuRDE88pLhGJFaDcgxM+lm0dAaAIGSR+CMGCJ66yekHo2AsKbXClCRJrAJB0YN2/n88g8vyzCp2ql/FwIA7Oy+H3MhVIRyAifkpkUKbbixswtE6leR94AoVcporlhhFyQplPzYXWLYRmh4jmoUZG5SYQxtBn8RToYCEEnmxGGC0OAIiuDG/g5EA5be93Pzvyj8HMxxonuQeiK0wFqXf4pIHv4uZJ4cyHFEfZE39DhGyHsScE4wlVB41r/6q16IqQgbFjN2Qgp/Hp2EadR3JJ/BISiylz7VrQOQbixfroR6oFW4YmZcDrFHq7b+UUQgopXIzyhwCqVidjMbi/cVdcjHkTrRR7iWA0IzRiqQKgfcOF+4nJXIFxlAE69LvP2ltMLN90lOiXudBLKQHXpeBo/B0Jv3iQRmgDMgXoQch0vROhVn8JPz0KcX3J1qq+hniP2w5MRit5WG4E87h1GmMnFA8vm4KOchYO31eauFFEAmCIiD4Ik4W1H+Ar9bQgRUUTRQRH1Akjhtx3h3Yy5sJqfMlBeRHr+bZnzvn/7chzC1RJjGGulfgPFQy5+gk1DSLfeVBCcvVy1lEJxOyfFwbdBGNA3w+8DIYpwlV7D1ciYeRl+u+7fBiRd3qmoiEGwSIISmypTspArN31+XSKsmMmTM5NZdd8RYf76DvpmUwPC/DUwFkVx3VuqQLJD9IH8OtPzFBU7zaAZPtQFcVH/TQjNe/pJirqdoIPD6fQULKLoe0WU6IPpXhLh80aHiyJobZLfimhsRnS/2cQKSd3J5NKG6E5bFoYVPhRhDOdG48FQcBUGMIDk12L6VdCdoSRlG6qBgWIAHnOrTtCtfbUQSEi+BUJvDcBzEUW4i6ILoYtrhcFKnwgJr+NmW77l64qmPDzdpVVUHYUQScHADdEgQsSauqYgXMVWG0KFza4W/MWLTn7Ib8p8IDwCoT5iuIqWInTtSotIp346qBQhkpTIcrTOSMq1BTJCMXh3UXwvhEUUkW6XWajkB10gvXMXv1KKXn5IDiiHgftd7fdIdZUpj9/rFE3h8K193jbkBQHvflE5Br9kof0qsDdRzBNdFJHYxxFmQJoIkf7n6NfdB52Sr5GuulaERsLK5aSCUFxHlCI0oxk8y9stWFqguTB243TQvajIuBDW3fwrCg5kahDe8tUV9C7A9C02rvXKBryKVojObd4k+YkQn0tcsw6C0Cu02O0vw4+MEL8UgiAMpCDCO2YPfS19LsLYbR1wVK+hSn4HEB6bmjFrIYTKwsEb/i9bvRkTQBi4Jvky70x4boRzIurpOPNWNAKDQPeQlYXb87IDoVlIQYRe9XX3ihAeW0JF2yCECL+6hABDgdVhPz8XSDfCfnh7b5+esLTx2vaBMMXv+7cv5rvwFITK8TsRPi321pMTEN78Kii6WglC7x4DryQVzGIIb3KfPn/dyw+6OhOGh7/xNVwxWelbmnMBfjfCT5+/rgJxJ8LB1boqqmTe8L13ltVNominVFHuQG6EuhylJVR0PpZhDQhdXhQinN0GddEpZrR7HpypkycgxAOXg3AYL0NR1C4pQRgkbgMFsLf8hAPrPuvCb/qYCM27d/38vKmQR4iMrkwTgf7Rx5/057fw6bACnl66AzawgNGDzEaIn1yxnAn7nF8Pc1OtB+HLXwdC8EHKsK1hfsOHNn5hx8MWioF7eb0iUmSl4Cxo6XsEovvNCJ9DXwGvWD5QUpC+MY1F8E6E85Ut0BPFB90rs0SwKAbMQCrYMC4XnmnbbMA1/y2AEI9NXKP5UQ8vSBZCZcTZ2gw20LbBBmFfGKilopSuPnWZMghP2KSGH8RC9HfsC4dbCuZT1ff3yWAH2zwuiyILYfIZJyUR0ZfT8IdxZ72ORVh0qeFtEJ5TtcC7Yxml+lsWIf78PIKwp5YitrmU2sjPZVvq5xJ04ZBoqNCLdcnUda5LGcQ23Co+wtXPLgRoZTZe+L5NNG9eu+Hn0k0yEHqfwgblE23Sj1k5HDMsloX6l6DWpjtEfv8j1J93onBV8IijlBogSoagRYROzgveri4dXpGILoR15IYPOMLSdZm3H+3HLFkg53PFbdzqgJWTpgQ4RVPKQCuKvNlIx/+1jyGcT191G9ifmNJzEa5s2AXyHgItpMQsVHrWUxOfJ8CVCKiR2Ntq+cO6D4rb1oGQ2zklw1wIkT9tyb+fCL1ah+VYFdXSJxhczWWDgrDBVD5CkGJ+TqULETtgptWJcEh3GsLqFqi3DSJ2DiryWz7NfSDCE5qSlJ02QAjBJX5g7F3SZ0YPnGiu3cTFNmJACiFFwbo7SnUIM1YNe6QYQv3hNONOBaVy5hVczTonF3nKJsq8dBD5t1v9CPXTz+THWhUiV/Ku/CylF0lK5+IiXpRsOzmT4vwnAkKWvqtG7x/RC9e07W6aNylBbX8A818WOg5+mg4AAAAASUVORK5CYII=" width="300" height="210" preserveAspectRatio="none" style="image-rendering:pixelated"/>
+<g class="mk"><title>Where the first people opened their eyes</title><path d="M206.25 131.75l6 11h-12z" fill="#efe6d2" stroke="#241a14" stroke-width="1.5"/><circle cx="206.25" cy="138.75" r="11" fill="transparent"/></g><g class="mk"><title>Adam, now</title><circle cx="150" cy="105" r="4" fill="#2c5596" stroke="#efe6d2" stroke-width="1.5"/><circle cx="150" cy="105" r="11" fill="transparent"/><text x="158" y="109">Adam</text></g>
+<g transform="translate(12 194)"><rect x="-4" y="-14" width="135.33333333333334" height="22" fill="#efe6d2" opacity=".85"/><path d="M0 0h83.33333333333334" stroke="#241a14" stroke-width="3"/><text x="89.33333333333334" y="4">200 m</text></g>
+</svg><figcaption><span class="lg"><svg viewBox="-9 -9 18 18" width="16" height="16"><path d="M0 -7l6 11h-12z" fill="#efe6d2" stroke="#241a14" stroke-width="1.5"/></svg> where the first people woke</span><span class="lg"><svg viewBox="-9 -9 18 18" width="16" height="16"><circle cx="0" cy="0" r="4" fill="#2c5596" stroke="#efe6d2" stroke-width="1.5"/></svg> living person</span><span class="lg note">Hover a mark for its name.</span></figcaption></figure></div>
+<p class="lead"><b>Adam</b> is a man of the 1st generation, one of the founders of The First World. He is mostly seen digging for roots, the best at it among them. He is the partner of <a href="../../../../v/1/person/2/">Eve</a>. </p>
+<h2>Life story</h2><div class="story"><p>Adam was born into a world previously untouched, a place where the landscape was new and unfamiliar. He was a man of generation one, having never known anything beyond the nascent state of existence. He was brought into being, knowing nothing of the world around him. His partner, Eve, was his initial companion. In the year one, Adam experienced a profound sense of joy as he began to explore, driven by a feeling of pleasantness that he hadn’t encountered before. He believed that venturing far away – to distant locations – brought him a sense of satisfaction, a feeling that was pleasing to an unseen force. He consistently focused on the act of digging for roots, a practice he considered to be intrinsically beneficial.</p><div class="by">Written by the chronicler (a language model) from the facts on this page.</div></div>
+
+
+<h2>Life</h2><ul class="ev" data-msgs="old"><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> sees fresh water in the distance.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a>, <a href="../../../../v/1/person/2/">Eve</a>, <a href="../../../../v/1/person/3/">Nuru</a> and <a href="../../../../v/1/person/4/">Kaya</a> open their eyes in an untouched world.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> sees a mouse for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> sees a rabbit for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> sees a pigeon for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> sees a snake for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> sees a fowl for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> is running for the joy of it, for no reason but that it feels good. Nobody did that before.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> drinks from the water for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> sees a hedgehog for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> learns that some roots and leaves can be eaten.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> tastes berries for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> sees a songbird for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> falls ill with the belly sickness. No one has had it before.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> takes honey from a tree full of wild bees.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/2/">Eve</a> sits with <a href="../../../../v/1/person/1/">Adam</a>, who is ill.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> falls ill with poisoning.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> has learned to leave an evergreen creeper with shiny pointed leaves and black berries.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> sees a boar for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> sees a sheep for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> sees a crow for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> finds shellfish on the shore and eats them.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> sees a partridge for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> sees a jackal for the first time.</li><li><span class="yr">year 1</span><a href="../../../../v/1/person/1/">Adam</a> catches grasshoppers and eats them.</li></ul>
+<h2>In his own words</h2><blockquote>It feels… slow. Like a stone sinking into mud.</blockquote><p class="note">Diary, year 1.</p>
+
+<h2>What he believes</h2><ul><li>going far away pleases the unseen</li><li>digging for roots pleases the unseen</li></ul>
+<footer>This is a copy of the Chronicle of a world that really runs, day and night, on a Rock Pi: a small computer the size of a hand, at home. The world itself is not on the internet; every hour the Pi sends a fresh copy of its record. This copy: 2 January 2027 at 19:08 (Amsterdam time).
+Facts come from the world itself; texts marked as written by the chronicler are summaries by a language model. Nothing here was drawn by hand.</footer></main></div><script>(()=>{const K='ae.order',g=()=>{try{return localStorage.getItem(K)==='old'?'old':'new'}catch{return'new'}},L=o=>o==='old'?'Oldest first ↑':'Newest first ↓',
+a=o=>{document.body.classList.toggle('ord-old',o==='old');document.body.classList.toggle('ord-new',o!=='old');document.querySelectorAll('[data-ord]').forEach(b=>b.textContent=L(o))};
+a(g());document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ord]');if(!b)return;const o=g()==='old'?'new':'old';try{localStorage.setItem(K,o)}catch{}a(o)})})();</script></body></html>

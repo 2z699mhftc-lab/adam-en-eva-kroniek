@@ -1,0 +1,154 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peoples and beliefs · The Chronicle</title><style>
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;src:url(../../../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;src:url(../../../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya';font-weight:400;src:url(../../../fonts/alegreya-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya';font-weight:400;font-style:italic;src:url(../../../fonts/alegreya-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Alegreya';font-weight:600;src:url(../../../fonts/alegreya-latin-600-normal.woff2) format('woff2')}
+:root{--loam:#241a14;--bark:#4a3524;--straw:#d9b56a;--bone:#efe6d2;--ink:#120c08;--lapis:#2c5596;--px:'Atkinson Hyperlegible',system-ui,sans-serif;--serif:'Alegreya',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--loam);color:var(--ink);font:17px/1.5 var(--serif)}
+a{color:var(--lapis);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{display:grid;grid-template-columns:200px 1fr;max-width:1180px;margin:0 auto;min-height:100vh}
+nav{padding:18px 14px;color:var(--bone);font-family:var(--px);font-size:15px}
+nav .logo{font-size:22px;color:var(--straw);line-height:1.1;margin-bottom:18px;display:block}
+nav .logo small{display:block;font-size:12px;color:var(--bone);opacity:.75;margin-top:4px}
+nav a{display:block;color:var(--bone);padding:3px 0}nav a:hover{color:var(--straw);text-decoration:none}
+.ord-old [data-msgs=new],.ord-new [data-msgs=old]{display:flex;flex-direction:column-reverse}
+nav button.ord{display:block;background:none;border:1px solid var(--bark);color:var(--bone);font:400 13px var(--px);padding:3px 8px;cursor:pointer}nav button.ord:hover{color:var(--straw)}
+nav h4{font-weight:400;color:var(--straw);margin:16px 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+nav form input{width:100%;font:15px var(--serif);padding:4px 6px;border:2px solid var(--bark);background:var(--bone)}
+main{background:var(--bone);padding:22px 32px 48px;box-shadow:0 0 0 4px var(--bark),6px 6px 0 4px rgba(0,0,0,.35);margin:12px 12px 12px 0}
+h1,h2,h3{font-family:var(--px);font-weight:600;color:var(--loam);line-height:1.2}
+h1{font-size:30px;margin:0 0 2px;border-bottom:3px solid var(--bark);padding-bottom:6px}
+h2{font-size:21px;margin:26px 0 8px;border-bottom:2px solid #cdbf9f;padding-bottom:3px}
+h3{font-size:17px;margin:16px 0 6px}
+.sub{font-style:italic;color:#5b4a3a;margin:2px 0 14px}
+.box{float:right;width:300px;margin:0 0 14px 20px;border:3px solid var(--bark);background:#f6efde;font-size:15px}
+.box h3{margin:0;background:var(--bark);color:var(--straw);padding:5px 8px;font-size:16px;text-align:center}
+.box table{width:100%;border-collapse:collapse}.box th,.box td{text-align:left;vertical-align:top;padding:4px 8px;border-top:1px solid #ddd0b0}
+.box th{width:40%;font-weight:600}
+.lead{font-size:18px}
+.story{border-left:4px solid var(--straw);background:#f6efde;padding:8px 14px;margin:10px 0}
+.story .by{font-size:13px;color:#6b5a48;font-style:italic;margin-top:6px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+ul.ev{padding-left:0;list-style:none;margin:6px 0}ul.ev li{padding:2px 0 2px 64px;text-indent:-64px}
+.ev.noyr li{padding-left:0;text-indent:0}
+.yr{display:inline-block;width:60px;text-indent:0;font-family:var(--px);font-size:13px;color:#6b5a48}
+.tag{font-family:var(--px);font-size:12px;background:var(--bark);color:var(--bone);padding:0 5px;margin-right:4px}
+table.t{border-collapse:collapse;width:100%;font-size:15px}table.t th,table.t td{padding:4px 8px;border-bottom:1px solid #d7c9a8;text-align:left}
+table.t th{font-family:var(--px);font-weight:400;background:#e3d6b6}
+table.t.fit{width:auto}
+.dead{color:#6b5a48}
+.tree ul{list-style:none;padding-left:22px;border-left:2px dotted #b8a57e;margin:2px 0}.tree>ul{border:0;padding-left:0}
+.note{font-size:14px;color:#6b5a48}
+blockquote{margin:6px 0;padding:4px 12px;border-left:3px solid #cdbf9f;font-style:italic}
+.kn{clear:both;margin-top:26px;border:2px dashed #b8a57e;background:#f6efde;padding:6px 14px}
+.kn h3{margin:6px 0}.kn.edit{border-style:dotted}.kn summary{cursor:pointer;font-family:var(--px);font-size:14px;padding:4px 0}
+.kn textarea{width:100%;font:16px var(--serif);padding:6px;border:2px solid var(--bark);background:var(--bone)}
+.kn button{font:15px var(--px);background:var(--bark);color:var(--bone);border:0;padding:4px 14px;cursor:pointer}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 22px;clear:both}
+figure.chart{margin:6px 0}figure.chart figcaption{font-family:var(--px);font-size:14px}
+figure.map{margin:8px 0 14px;clear:both}figure.map svg{width:100%;height:auto;border:3px solid var(--bark);display:block}
+figure.map text{font:12px var(--px);fill:#120c08;paint-order:stroke;stroke:#efe6d2;stroke-width:3px}
+figure.map figcaption{font-size:14px;color:#5b4a3a;margin-top:4px}.lg{margin-right:14px;white-space:nowrap}figure.map figcaption .lg svg{width:16px;height:16px;border:0;display:inline-block;vertical-align:-3px}
+.box figure.map{margin:0}.box figure.map svg{border:0;border-top:1px solid #ddd0b0}.box figure.map figcaption{padding:2px 8px 6px;font-size:12px}
+footer{clear:both;margin-top:36px;font-size:13px;color:#6b5a48;border-top:1px solid #cdbf9f;padding-top:8px}
+.cards,.ord-old .cards[data-msgs],.ord-new .cards[data-msgs]{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:8px 0 14px}
+.ord-old .cards[data-msgs=new]>*,.ord-new .cards[data-msgs=old]>*{order:calc(-1 * var(--i,0))}
+.card{background:#f6efde;box-shadow:0 0 0 3px var(--bark),4px 4px 0 3px var(--ink);display:flex;gap:12px;padding:10px;align-items:flex-start;font-size:15px;line-height:1.35}
+.card img,.card .noimg{flex:none;width:72px;height:72px;image-rendering:pixelated;background:#3a2a1c;box-shadow:0 0 0 2px var(--ink)}
+.card b{display:block;font-family:var(--px);font-size:16px;color:var(--loam)}.card .w{color:#5b4a3a;font-size:14px}.card .u{color:#6b5a48;font-size:13px}
+.tlf{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}.tlf button{min-height:40px;padding:6px 12px;font:15px var(--px);border:0;cursor:pointer;background:#e3d6b6;color:var(--loam);box-shadow:3px 3px 0 var(--ink)}
+.tlf a{min-height:40px;padding:8px 12px;font:15px var(--px);background:#e3d6b6;color:var(--loam);box-shadow:3px 3px 0 var(--ink)}
+.tlf a.on,.tlf button[aria-pressed=true]{background:var(--bark);color:var(--straw)}
+.tly{display:flex;gap:18px;padding:10px 0;border-bottom:2px solid #ddd0b0}.tly>div:first-child{flex:none;width:96px}.tly h3{margin:0}.tly .n{font-size:13px;color:#6b5a48}
+.tlall{display:block;margin-top:4px;font-size:13px}
+ul.evall li.key{font-weight:700}
+.tly ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:4px}.tly li .tag{margin-right:6px}
+.k-life .tag{background:#a83a24}.k-find .tag{background:#2c5596}.k-fun .tag{background:#4d7340}.k-world .tag{background:#6b5a48}
+.moment{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:22px;align-items:start}
+.moment figure{margin:0}.moment svg{width:100%;height:auto;display:block;border:3px solid var(--bark);box-shadow:5px 5px 0 var(--ink);image-rendering:pixelated}
+.moment figcaption{font-size:13px;color:#6b5a48;margin-top:6px}.moment .says{font-style:italic}
+.earlier{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}.earlier p{margin:4px 0 0;font-size:14px;line-height:1.35}.earlier svg{width:100%;height:auto;display:block;border:2px solid var(--bark)}
+@media (max-width:760px){.moment{grid-template-columns:1fr}.wrap{grid-template-columns:1fr}nav{padding:10px 12px}nav .logo{margin-bottom:8px}nav h4{display:none}nav a{display:inline-block;margin:0 12px 2px 0}nav form{margin-bottom:6px}main{margin:0}.box{float:none;width:auto;margin:0 0 14px}.cols{grid-template-columns:1fr}}
+main{min-width:0}
+.mt{position:absolute;opacity:0}.ml{display:none}
+@media (max-width:760px){nav .ml{display:inline-block;font:400 17px var(--px);color:var(--loam);background:var(--straw);padding:6px 16px;margin:4px 0;cursor:pointer}.mt:focus-visible+.ml{outline:3px solid var(--bone)}.mt:not(:checked)~.mi{display:none}nav .mi h4{display:block;margin:12px 0 2px}nav .mi a{padding:5px 0}}
+
+.sec{margin:0}.scr{overflow-x:auto;margin:6px 0 10px}.scr table.t{width:auto;min-width:min(100%,460px)}.scr.full table.t{min-width:100%}.scr table.t td{vertical-align:top}.scr table.t td.nb{vertical-align:middle}
+.toc{font-size:15px;color:#5b4a3a}.bkyears{font-size:15px}.bkyears a,.bkyears b{margin-right:8px}
+table.t .nb{width:110px}table.t.num td.nr{text-align:right;white-space:nowrap}
+.nb i{display:block;height:9px;background:#4d7340}span.nb{display:inline-block;width:60px;height:9px;background:#ddd0b0;vertical-align:middle}
+.str{display:inline-block;width:46px;height:7px;background:#ddd0b0;margin-right:6px;vertical-align:middle}.str i{display:block;height:100%;background:#9a6a14}
+.dl{margin-left:4px;color:#6b5a48}.dl.up{color:#3f6b2f}.dl.dn{color:#a83a24}
+.bl{list-style:none;margin:4px 0;padding:0}.bl li{margin:0 0 5px}.bl small,table.t small{color:#6b5a48}
+tr.gone,li.gone,.strains .gone{color:#80705c}.strains .gone li:not(.gone){color:var(--ink)}.laws tr.gone td:first-child,.ltree .gone{text-decoration:line-through}
+.sw{display:inline-block;width:10px;height:10px;margin-right:5px;box-shadow:0 0 0 1px var(--ink)}
+.zoo{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:4px 20px;align-items:start}.zoo .scr{margin:0}
+.strains,.strains ul,.ltree,.ltree ul{list-style:none;padding-left:18px;margin:2px 0}.strains,.ltree{padding-left:0}.strains ul,.ltree ul{border-left:2px solid #cdbf9f}
+.figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}.figc{display:flex;gap:10px;align-items:flex-start}svg.fig{flex:none;background:#0b1024;border:2px solid var(--bark)}
+.sec>svg,.charts svg,svg.web{max-width:100%;height:auto}
+.ch{margin:0}.ch figcaption{font-family:var(--px);font-size:14px}.ch figcaption b{margin-left:6px}.ch .ax{stroke:#cdbf9f}.ch .tk{font:11px var(--px);fill:#5b4a3a}
+.play{font:700 14px/1 var(--px);min-width:76px;padding:7px 9px;margin:2px 4px 2px 0;background:#e3d6b6;color:var(--loam);border:1px solid var(--bark);cursor:pointer}.play.on{background:var(--bark);color:var(--straw)}.songvol label{display:inline-flex;gap:8px;align-items:center;margin-right:12px}.songvol input{accent-color:#87600c}.play[hidden],.songvol[hidden]{display:none}
+.wctl{display:flex;flex-wrap:wrap;gap:6px 18px;margin:8px 0;font-size:15px}.wctl span{display:flex;flex-wrap:wrap;gap:4px;align-items:center}.wctl a{padding:2px 8px;background:#e3d6b6;color:var(--loam)}.wctl a.on{background:var(--bark);color:var(--straw)}
+.web{background:#f6efde;border:3px solid var(--bark);display:block}.web .wnm{font:13px var(--px);fill:var(--ink)}.web .tie:hover line:first-child{opacity:1}
+.treewrap{overflow:auto}.treewrap svg{display:block;margin:0 auto}.treewrap .ln{stroke:#8a6a3e;stroke-width:2;fill:none}.treewrap .ln.love{stroke:#c85a4a}
+.treewrap{border:3px solid var(--bark);background:#f6efde;margin:8px 0 14px;padding:6px}.treewrap .nd rect:first-child{fill:#e3d6b6;stroke:var(--bark);stroke-width:2}.treewrap a:hover rect:first-child{fill:#f4e3b4}.treewrap .nd.dead rect:first-child{fill:#efe6d2;stroke-dasharray:4 3}
+.treewrap .nm{font:700 13px var(--px);fill:#2c5596}.treewrap .fam{font:400 11px var(--px);fill:#5b4a3a}.treewrap .ag{font:13px var(--serif);fill:var(--ink)}.treewrap .mn{font:italic 12px var(--serif);fill:#5b4a3a}
+
+@font-face{font-family:'Pixelify Sans';font-weight:400;src:url(../../../fonts/pixelify-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Pixelify Sans';font-weight:700;src:url(../../../fonts/pixelify-sans-latin-700-normal.woff2) format('woff2')}
+:root{--pix:'Pixelify Sans',monospace}
+body{font:17px/1.55 'Atkinson Hyperlegible',system-ui,sans-serif}
+h1,h2,h3,nav .logo,nav h4,.tag,.yr,table.t th,.bktabs a,figure.chart figcaption,.box h3,.btn,.tlf button,nav button.ord{font-family:var(--pix)!important;font-weight:400}
+h1{font-size:38px;font-weight:700;border-bottom-width:4px}h2{font-size:25px}h3{font-size:19px}
+nav .logo{font-size:28px}nav h4{font-size:14px;letter-spacing:.08em}
+main{box-shadow:0 0 0 4px var(--bark),8px 8px 0 4px var(--ink)}
+.box{box-shadow:5px 5px 0 0 var(--ink)}
+.story{font-family:var(--serif);font-style:italic;font-size:18px}
+.hero{margin:-22px -32px 22px;position:relative;background:#2c5596;border-bottom:4px solid var(--bark);overflow:hidden}
+.hero svg{display:block;width:100%;height:220px;shape-rendering:crispEdges}
+.hero .t{position:absolute;left:28px;bottom:20px;color:var(--bone);text-shadow:3px 3px 0 var(--ink)}
+.hero .t small{display:block;font:14px var(--pix);letter-spacing:.12em;color:#f4c542}
+.hero h1{border:0;color:var(--bone);font-size:46px;margin:2px 0 0;padding:0}
+.btn{display:inline-block;background:var(--bark);color:var(--straw)!important;padding:10px 16px;box-shadow:4px 4px 0 var(--ink);font-size:19px;margin:4px 0 8px;min-height:44px}
+.btn:hover{text-decoration:none;background:#5c4330}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:22px 0 6px}
+.tiles a{background:var(--bark);color:var(--bone);padding:10px 14px;box-shadow:4px 4px 0 var(--ink);font-size:14px}
+.tiles a b{display:block;font:400 20px var(--pix);color:var(--straw)}.tiles a:hover{text-decoration:none;background:#5c4330}
+@media (max-width:760px){.hero{margin:-10px -12px 16px}.hero h1{font-size:34px}}
+</style></head><body><div class="wrap">
+<nav><a class="logo" href="../../../v/1/">The Chronicle<small>of The First World</small></a>
+<form action="../../../v/1/search/"><input name="q" placeholder="Search the Chronicle" aria-label="Search"></form>
+<input type="checkbox" id="mt" class="mt"><label for="mt" class="ml">Menu</label><div class="mi"><h4>Read</h4><a href="../../../v/1/">Main page</a><a href="../../../v/1/moment/">A moment in the world</a>
+<h4>People</h4><a href="../../../v/1/people/">People</a><a href="../../../v/1/families/">Families</a><a href="../../../v/1/births/">Births</a><a href="../../../v/1/deaths/">Deaths</a><a href="../../../v/1/web/">Web of people</a><a href="../../../v/1/between/">Between people</a>
+<h4>Life</h4><a href="../../../v/1/lore/" aria-current="page">Peoples and beliefs</a><a href="../../../v/1/languages/">Languages</a><a href="../../../v/1/dictionary/">Dictionary</a><a href="../../../v/1/music/">Music</a><a href="../../../v/1/freetime/">Free time</a><a href="../../../v/1/drink/">Drink and herbs</a><a href="../../../v/1/property/">Property and trade</a>
+<h4>World</h4><a href="../../../v/1/map/">Map</a><a href="../../../v/1/nature/">Nature</a><a href="../../../v/1/land/">Land and wood</a><a href="../../../v/1/matter/">Matter and laws</a><a href="../../../v/1/disasters/">Disasters</a><a href="../../../v/1/sky/">Sky</a>
+<h4>History</h4><a href="../../../v/1/timeline/">Timeline</a><a href="../../../v/1/years/">Years</a><a href="../../../v/1/discoveries/">Discoveries</a><a href="../../../v/1/numbers/">Numbers</a>
+<h4>Order</h4><button type="button" class="ord" data-ord>Newest first ↓</button>
+<h4>About</h4><a href="../../../v/1/#idea">The idea behind it</a></div></nav>
+<main><h1>Peoples and beliefs</h1><p class="sub">The peoples, their customs, what they believe, their stories and their places. Names and meanings in their own words.</p>
+<h2>Map</h2><figure class="map"><svg viewBox="0 0 640 420" role="img" aria-label="Map">
+<image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUAAAADSCAIAAAC0K44BAAAVAElEQVR4nO2dy9Hkug2FOzM7AWfgGLxxAt7Yi/HaETiVG8SEcxdT1aWR+MDjAAekWIXFVI9EAgfnEyX9avXnb//8a2j899//+oZn31s4s/rP//+eENHaLlH1ujJq0/MXZRDnQ3fVIK64AgHO8XFBgBOkCJolRwdntpnW+kZ1gK//PgAHGTe63spK5iOHjboA30B98yk0sPBQKeKmiLMZnUBnFAX4aVmsidP0hasBZ3icPKRMrobO0opEL+FyAPfuVy208GItKLyT5xFHlbChLq6AdPZQFmp+/pGocxVRrmap287cXpoTHggSrRUwuBruwbALYI/zUGYtYqNM89noLcgwV8b9AS5yv1RiSps76eobFPbQWxBjioZ1uh8XH4hGzojzJV1fs7YQgPeDeTpgwb6Hxh1gP8PYS1+zEenKNoMIcCmGn50StvIAfIsGwDaGzaaJMCJd1l5wAU7AmHKweCpMb3RahAM87iXQhXQpJYGSNI5tD3us1Z7eVmK0AQ5aK0KHokvpV5IOsLBfqHbbWK3f8cygAdxssNkWdB0HsS7Azcfg/PwfgIGRCnAPWs+hna6gJBalFwJ/sygUzCeyAX6uw8L2Lw2w6vG114YN4IU8EBGuPyPBD8yDDZY7Bj/TO/RGkExvNDfKAbxB83rpnRUYzjC91/TIBng6jgrggi0c53YYRtFLb3SRSAVYC+eKjRwnFndk3CnW6jg3XDexgg6u0xnLtvOWmLPMd8ZVhEPvNOwA59NbH+Cg1+i8Ks7aq4ouwFMv5gPcHISuoEq0w/ABGBtGgOG9abZKvmWd8ByMDsNr9bpCWAAOas+zScvRa7t38HKAVzxM1wnLNXDm8VWyRNNFdH7N6OWL8AHYE6kAmx+oKt5gFb1AgDcgvHhn5QZgTW35OzCwYRBIKvTPTK/hSnibVXqDtZee528A2/xnaxiQkzpdNEingj+oL2XprdBcYeub/5WQwEd1y/cArEpMotuuAI9/XkNVGr2/ktazZtf9MgPqoAuEhN7CaYZagA2DFwS4WaaB3mpdbvaFOLsCYFQjsXjQWzhNUnhQm1a0AcCeoDe3YMwBhncxAhKWdtMvDBqcbRahMsOH3jgHrgdwxG/Ae3IYJGbwt1mEyjwfgOMcmAowNnVugyW2CwV4rZPqw3CQ/fIADoUHO7I5DSfAfh3KMjyF8/aPQ6+w712Asf2LK6CCiB4NPbVUQ/c5u211rdDfmvGULgNgeBvoDW76rwjAlEcsB4WbAabTUi2a0jUAhrc2qJg6IppvC499bEsmH+Bp7QaG9w7goxCfq8q2zkm2oUsGFFp4WijBOALg0MOxHODb0eTQe2sZqtcfZ+em8C/aJJXJDCD5fawiJAJm7YHs0Dt9dtoQLoAlS/GirdK6jQKwASTDD9kceoPcpbUQAeCFunXN0Ow5J8A2hp+zqHhmoVvfEtF+k5snCWCJTenC9dSEeE6ICsrTvSmC0D0AF3EgHmBJp+kaAYUzDxXxDgpbCSx66R2Hx88/flBMGAvwEp0TmltSi9/ZHqFy6PV8E7CmAfzx848fvyLCihLND8AiZ09JAwKcswjnMExvcUL4AZ726AA8Us1c1LQBhn6YtUoDeJu34dQJSYNSAS7eS7OPDQudth82xSApYaWgd7l4mN1yG+d1AHscDAQY+ysE+QCf30BBmVAF8HOoA3ASw9UAjuhywXbXDFWDxsIegMMBTmDgALxWqHqUDXDxjsoXRkl1zV0MkCxHb/HDdP0wdK05ThLAdborOc4N7N7bF65bqBXeDHCRPFMBlvdeO3191W5VwzGgABx0Ck3vr0qZyrnJs50DLO99WbHMqvXqjfie7XIA139a1kxFhdy8AGt7X1Mmj2RAo2sPkSr1igBM769Nmd5eFXKLAvhmgsrHOY9kyRibbx8UAbhOo1Wy9HYskl4swP7pq7WTjnEawBEPctC7bJClt2OF3CTCHoBrAWxmI7qc617Few38gjc3PclQd4Cx3NL7ak6PC7DtdNrWl+d0TjNQGu3XITlzVCYfiWnWZdiTEpfhHHr36DJKigpJasfZHGDnoa63V0GAnd7V9q5Ui7E6cJPUDrI/wON2evaVc5hw/oyyr2rqOi2WJ1bTqOZJXwFwr3nyXQa9jwB4ynDPlHKPQhpXrb+D8qcbPLdPK8qj4SeN3iKvR/KI1auLBXACoqF6JrTYDHBmXS6AE7iliJLmjCtyWIBzjqqQdtTs6a3Aml51znUAtms95tkJcMSZ0cDcWwZWtCDFVgV4Od9oq+stqmaGPTzT1aN3ytbE8VDXGSHZGnY/ANs9YWAYGPuJ7O/O834evKdYbf0DYgDee2XwyMKlt6bChsQGdZlrxwLsn90moxHgm43MZ3d0MxmsUwHgpVdgVWIowOCDC+9sy6e2yegC2H/HhW6m6B4Dr4RtPNMFbEqapr8KoYjoTeo/f3YBbPha/0IOA/Z4oFICwHQBe5Km6U8HGHK2P0jedQ28/SLsb95YItTPbRf/bn1Tzzj9hRMloNtLydms676wm1g7AdzL0CPLVBngIkwXUCKstgtaO40nCgLVk/DYe70NYv+MtNALd7Q+E5avZXi8+7oAa/ueCQk95AA/9w0EWL4g0+3VlMnvMOclxk4AS9wZylhlgMf3usZp81fgyoZbCODKemo9EMpJqOH96V1FkMjIfBKrmfdCMa2LAjBdlsoAF4+nCFNNDsAwCzbDfG/vbStwkK/o3jbk3DyF7m3/uW5Kz7tsmOuSAAy8/1xTTGHtEaYiWhoLRa+iz23rOhmXiriSsejWlFFVO9eBXNur/utXfJ4tL1JMtQiqF8htWQ21tXMdyPW8dt8GwPJRxq8gh9RTKiQ5y6XDrrorSmc+Qu0UNr99434KLdnz+kT+NCF4VdVceEtYWOABeAOAIXnCAJZf9Ku++xJRWDUjHoDfBjAwT6FoSX8H3hVgecKq9r8EYK0CWE/CY5yzqgq/A2EAQxgoaEdztsLGwxkuoptHBLMxIB4z0Gs+AB2AiwJs7j2KYYp633kH5yOG0hL6dQCGAdx7DAXCXhzDcBNQXAIB+DavE4CIZh2ALUl4hgUWHMGwfJfMFTgf4OY3MeUKQJIfiyAZNgdglAljAb5tNiBTQu90xp7coQyrttfCCQG42sXIuBzULHEnXH6AIdXBANYez4RKSUbQSh/UV/n23wYL278TwLYTGfMUcXk676JjEyt3DXwbUzVjfYAlJoC4JI4QFGAFc8O2bzGAIxiW7DIYv6kpqn+SMZ0OwNJbBJLKuakMkE8vAOBpxk45zKYcp6pVEA6GSkzVRfJyGNfJBOIBVUciErsDbLPUOEX54QD4FI4Z4AgkbhsPAI6mtzg2dUJrtkzlfwMY9Z7xXrpydLEMpy2/kpGnScoB9itDZ2OJgJgwCWBIqKBKsGna8vscuTmXRJNogOlULBRl6Y0CWOKtiIPCeC65gsD29D7xywJ00qE61A9x9AYCDP/xgTQR4eNHAIxV45n8QfoAHPLqtmgRQ8eX7FgB4Di3LRrF9YwCeOCz0LXdpmO09YV7HYALRn0xUwF+bkBZhwdNas5i+602Q2JOBYIORm+jGq5hqHS/Bl8G4AiGJQg5fa+KIisw0ZQHYG3CeIAlGAe9TlWrphAe2/iG3A7AB2BttlEAjy+GUQCbF0kVwOYv32oTOwDvB3B0wnkrMHxkrLnhABNziA46aQfgb+StwHETQSwOHBMOMJ3YN9B7AB7ZLoHeOkZ3WqFmUXujGwRzQp6BAKO+JrEcwP6oWREdquVIXh7gHGjzvR53x7Js0EFaCODM9A7A9vbQoToAH4B3AJhiZTpRlKoj4ucfP75Bx9UJcH56B+ATTF9e6S3LcM77NA/ASJtO20OHagOAn/SWBbhsHIBHNk34EuISAbfdDdq//ON/B2BbLA9w8w/OCTalQxVEaQLAT3q/ANN5WC5CAL6ytArATXWm/7VHTEsDGq5J7wHYHOHvxEpDN2L5tY2QBt633nELtFVHx4Bhye4VSqgT4W+lzATYExKvCHcfkBYBsFkWrvNsd7CqVUGPjNfKLkrv1TE990jojXs00qMM3XlPhqfbV66FFQdgdfvHgwxEwNK7AcBXhs3K16mFEp9e45ufO1mKZlgLtlO7wVBwVlWSLgSwWfDVa0FVqv51QudiGMewIR+g0BL10xjeFWDV6Q89VVVFcv/cdjf+vKjzVJYOcISZJOrnMLwrwFpZ/CxVq+iZIfL3gT2ecwIst29cAzwtwUoKL78I8B6jawevVksvPTzAgzOZptviTqpR9h00oOATHQMFIFbL59bjeOfIdQrppTcB2DnlOHUzn3UAXivWBdhfci/5CMXSHDIC2JOKqqRMgIOuftOC8vOiEQISBS8OsPwuxq9oA2zIw1OS84RZiC7Kf0AzhbYWWD5WQImkFQT312trsarRn2mu8ArHeQOveLGZZ5omqF6/Kf2eLoJlplzmXku6bwcYWBWFXm0VmY4JpdfZvvdw69Rq3Nlxo+We/0yzjHCA0K9B3rXVkmyaaB0OvaFyadtqB9icyk4ATysiWud2wKbYMQ7gVd5qtgnA10+wvcw8bdY2Kc0lzTKDCufSyz1SRysm6S+KYQvAkEdzbOVROpRmkTHAt/Lr/2iADeCyDC8JcHTXVeWxOpRmkcxD2AE4Ti5Pf2MBDmWY3tQDcAV6NwAY9cySF+BxJUAfCCucihLUlTSX2FpovhWUg6u80t6WafpjFfP0V26D+TXw+Ds38H5rj8o7AWxj2KwAi175d5jXpVflbU98JGvpdYMIH0iK9PjAmbOfRtteQoafH3K/Emwrs7dNJqJXZVBamZuLBHjcngSA5S6HG1cLnsqgKourqIbrECTX9OicgGtTFpRcwM4CAA7ygaQ27TbPJG3ZGhzZTNLgJE9f5U6l0LtuoDSBAVzhS8/TwoTFB2Vo483/4qGIB3fgvatGb3QmEHGQK7Akp2gTTGuT1xxhTfpXCOsDzNJnUFH0+MsAHFHSdV9JbXSAWR6dFluEYYo443Kixy/C8AjgoMI8llU5dQOG/fRKGK7/7hitD6PHh6gEA9jwriBPYWbLGgy6AcM9ZYoATBSEEkCVAgEOLUxl01IA091j0yrfmhsHSiUIve1T6OjCIKaUG3RRgCXgAek9ACerZDuTmgAcXZ58HBTAQHrL+hWF8QZS5ESQbbYCuLcEaQ26NL3OH526fg63ZrIUmUoCVYpbtH4DGBtpXZcwLNG3pl/Nr9HxmJV4OLM5XuUQw2WFU6IlAc6MaWMM4tLRlVT9LB81eDLAnpEPwO0Xu2MNER1wgP2ZUGqHTD09Vblt6b/+CjpM0Lm1JW8HeFzw80s2OQZV1SzUPTqNTIyTAW5u6WQ4CAYswDn0Ct/1d/vkI2f9OYckIaxlDVMINfWkKpQuqHzgRAaAnZaFI1HhtBnyHfJe2rfPdQDLFUlbiOSPGWlbbig2H2C41HJH+o0bRAUdYH9D5RuLAL7qIpcs82TSI5b2HEQ+CL06Q6i8aLZv2klphCYVUvqGdAXunYX73c+NA/AtVO40eNqGbk2A6c2yXAN7nvyiV/uMOIATknd6qOlClTUNzvYAzGImOhnPaHOAm7ttwDAwbSLAHhv5jSgnTf7MTE2MI9KADDgBeLxzfYwHk6JyNldn7hzWSZ4R5Lyh0L0NmGYkeKAOUsYV2P99qGiBppOa0x5/+Jzi2TknhPDVIIFhLOQJb94IDXmZ0zgAi/JUUW3rnLP9TjPFeVG45ateKqA6To2Hyr4GTgP4lqe5Csn2yQALF3D5bWSIF4VHFgPkY+lyjAQM7IFJ8Xfgb/jppVwG25K/jtMbAdI8pw88ZgpypHAXlUrrMmw+v3jWeP38AGwHOMfrwqE8rsJaU7WLSqXloFVVJKn3+bkF4IVOoVE5h/bSP5RzBFRFNgUkEi1Nr7CoXqW3f2AArn8TC5twUC/prqKUYwbY/+xKEaFUq+7goD8HWJJWAhKSMy5PqoPtIZ0r9QSLKu2EExDhja6l0R3XJQf4OdpiAA8O2J5UQ9vGOuOoGRIstwTYdv783Pf2IQDgiHfB9urX/pckz9C2ca8a5Nqm7S5hcieADdw2LxwsAMuzrHBhaUg1ebriGNtCi9YB2M/zdeQuwNpEVwE4P95Z9TSETC7K7a3MCIYPwBVjP1lUi+fquDZrjwD4+28awHRxN45SGMSd/dY3UhDA14ABjP2Gbaim9L4m1LjuRaMwpnaSvApqICC2EWsAXPMNO+MLiZqBfQkbpYS4eQ0Xayr7GUTrSU0DOFTcZBs13VwTYJRcbwZYsplEPY/mvUYsDzDFRhXc7FHPXDW9nGShuJdvCaxmAPzUl9vp+gBfU6pz4KsfOwHs2T0E4DrBpVc79QFYHlx6sauoZ0zwTaxSQVx+zVPv2gt40NfeA7BOKafE+QkLAe79F+T9ARuHB2CUz4H0at90pwaYTsLtQ9u+yTkPGJbfD695VC0SKmh7u0T0Wktvc8CmYW5bKlbgZBgM9Tf3TbaUuXlTmzoTk79UKFkxczmGM2dg1XB6n8NKEqh4Cm0QoneCUTlzp1lVz3uwLhQjwnzyDCzcT6+ET0kO5QBGSVMN4Odm8iRVp4gQuzffZMiyBKQc7JEL4lLt1zCbORQCGCWKWaO4EuRdsbk2yNnjHPIdUgRgij/V18ChHeotmKGR47CIt0yGujbZ/Z7glhPkVSc7BICbBSQAnIMxBODbIHQ4KwDMLQflvWUAlvyBCy6QE2CIEVEASx6xLBXboNusCMtnRYDHZYxxSqN3rFqCFw/ACwF8LUruKPmC4XcIBuB8/OIwJgI8yI0OJ51qev5aL0XQ28wEcBeaziGQYRbA48ToHFbAmJ62djHIscrbAS7yBcMDcDWAtT5fFWA6fnswPEiJjl8RhrkJ17EQEmA6eEswLJyu+V908AyOxzJML0di9TR6pQB7rLlumNX06FPTvk67AwFmiSBvZSa9DYBvSpkH2iDMUjolKmVciN2Bj17WqQj1JEYgwG+mV9sMyV6eSelMYgE2+7VIOb2eJtN7APZiPN0FNRGdSafdIfQmqKEy/ODAnYm0C2A6XUSAc2YxWJZLfoJluclLOngArhUJhR+A6wPs6eABeAeAB7sDncoFOJrh5LQhx9+iANO5SobWqUCOQen0qmDWamWbffq5oaGDctJwfX7yJ0iXs4ucfk8PAAAAAElFTkSuQmCC" width="640" height="420" preserveAspectRatio="none" style="image-rendering:pixelated"/>
+<g class="mk"><title>Where the first people opened their eyes</title><path d="M416.8 239l6 11h-12z" fill="#efe6d2" stroke="#241a14" stroke-width="1.5"/><circle cx="416.8" cy="246" r="11" fill="transparent"/></g><a href="../../../v/1/person/1/"><g class="mk"><title>Adam</title><circle cx="308.8" cy="181.2" r="4" fill="#2c5596" stroke="#efe6d2" stroke-width="1.5"/><circle cx="308.8" cy="181.2" r="11" fill="transparent"/></g></a><a href="../../../v/1/person/2/"><g class="mk"><title>Eve</title><circle cx="416" cy="290" r="4" fill="#2c5596" stroke="#efe6d2" stroke-width="1.5"/><circle cx="416" cy="290" r="11" fill="transparent"/></g></a><a href="../../../v/1/person/3/"><g class="mk"><title>Nuru</title><circle cx="203.2" cy="130" r="4" fill="#2c5596" stroke="#efe6d2" stroke-width="1.5"/><circle cx="203.2" cy="130" r="11" fill="transparent"/></g></a><a href="../../../v/1/person/4/"><g class="mk"><title>Kaya</title><circle cx="436.8" cy="240.4" r="4" fill="#2c5596" stroke="#efe6d2" stroke-width="1.5"/><circle cx="436.8" cy="240.4" r="11" fill="transparent"/></g></a>
+<g transform="translate(12 404)"><rect x="-4" y="-14" width="212" height="22" fill="#efe6d2" opacity=".85"/><path d="M0 0h160" stroke="#241a14" stroke-width="3"/><text x="166" y="4">200 m</text></g>
+</svg><figcaption><span class="lg"><svg viewBox="-9 -9 18 18" width="16" height="16"><path d="M0 -7l6 11h-12z" fill="#efe6d2" stroke="#241a14" stroke-width="1.5"/></svg> where the first people woke</span><span class="lg"><svg viewBox="-9 -9 18 18" width="16" height="16"><circle cx="0" cy="0" r="4" fill="#2c5596" stroke="#efe6d2" stroke-width="1.5"/></svg> living person</span><span class="lg note">Hover a mark for its name.</span></figcaption></figure>
+<h2>Peoples</h2><h3>Massupra <i>("the first people")</i></h3>
+<p>4 members; looked up to: <a href="../../../v/1/person/3/">Nuru</a>.</p>
+
+<p><b>Most of them believe:</b> digging for roots pleases the unseen.</p>
+<h2>What they believe</h2><p class="note">As it is now, in year 1.</p><ul class="bl"><li><span class="str"><i style="width:53%"></i></span>digging for roots pleases the unseen <small><a href="../../../v/1/person/1/">Adam</a>, <a href="../../../v/1/person/4/">Kaya</a></small></li><li><span class="str"><i style="width:33%"></i></span>something in the sky eats the moon when it is angry <small><a href="../../../v/1/person/2/">Eve</a>, <a href="../../../v/1/person/4/">Kaya</a></small></li><li><span class="str"><i style="width:69%"></i></span>hunting angers the dark <small><a href="../../../v/1/person/3/">Nuru</a></small></li><li><span class="str"><i style="width:68%"></i></span>going far away angers the dark <small><a href="../../../v/1/person/4/">Kaya</a></small></li><li><span class="str"><i style="width:36%"></i></span>gathering angers the dark <small><a href="../../../v/1/person/2/">Eve</a></small></li><li><span class="str"><i style="width:35%"></i></span>digging for roots angers the unseen <small><a href="../../../v/1/person/2/">Eve</a></small></li><li><span class="str"><i style="width:33%"></i></span>picking fruit angers the dark <small><a href="../../../v/1/person/2/">Eve</a></small></li></ul>
+<div class="sec"><h2>Love and custom</h2><p class="note">How each people has come to see the body, faithfulness and joining as a couple: nobody set these, they grew from how they live.</p>
+    <div class="scr"><table class="t"><tr><th>People</th><th>Modesty</th><th>Faithfulness</th><th>Joining</th><th>Kin taboo</th></tr><tr><td>Massupra</td><td>11</td><td>28</td><td>3</td><td>16</td></tr></table></div>
+    <p><b>Couples</b> <a href="../../../v/1/person/1/">Adam</a> and <a href="../../../v/1/person/2/">Eve</a> · <a href="../../../v/1/person/3/">Nuru</a> and <a href="../../../v/1/person/4/">Kaya</a>.</p>
+    
+    
+    
+    </div>
+<h2>Stories they tell</h2><p class="note">No stories yet.</p>
+<h2>Holy places</h2><p class="note">None yet.</p>
+<h2>Resting places</h2><p class="note">None yet.</p><footer>This is a copy of the Chronicle of a world that really runs, day and night, on a Rock Pi: a small computer the size of a hand, at home. The world itself is not on the internet; every hour the Pi sends a fresh copy of its record. This copy: 2 January 2027 at 19:08 (Amsterdam time).
+Facts come from the world itself; texts marked as written by the chronicler are summaries by a language model. Nothing here was drawn by hand.</footer></main></div><script>(()=>{const K='ae.order',g=()=>{try{return localStorage.getItem(K)==='old'?'old':'new'}catch{return'new'}},L=o=>o==='old'?'Oldest first ↑':'Newest first ↓',
+a=o=>{document.body.classList.toggle('ord-old',o==='old');document.body.classList.toggle('ord-new',o!=='old');document.querySelectorAll('[data-ord]').forEach(b=>b.textContent=L(o))};
+a(g());document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ord]');if(!b)return;const o=g()==='old'?'new':'old';try{localStorage.setItem(K,o)}catch{}a(o)})})();</script></body></html>
